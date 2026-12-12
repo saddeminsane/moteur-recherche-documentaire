@@ -1,0 +1,3 @@
+Véhicules autonomes
+
+Un véhicule autonome combine des caméras, des radars et des capteurs lidar pour percevoir son environnement. Des algorithmes d'apprentissage profond identifient les piétons, les panneaux et les autres véhicules, puis planifient la trajectoire. La sécurité routière, la réglementation et la fiabilité des capteurs par mauvais temps freinent encore leur déploiement.

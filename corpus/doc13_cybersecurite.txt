@@ -1,0 +1,3 @@
+Cybersécurité et intelligence artificielle
+
+L'intelligence artificielle renforce la cybersécurité en détectant les anomalies dans le trafic réseau, les tentatives d'hameçonnage et les logiciels malveillants. Mais les attaquants l'utilisent aussi pour automatiser leurs attaques. La protection des données et la surveillance continue des systèmes sont essentielles.

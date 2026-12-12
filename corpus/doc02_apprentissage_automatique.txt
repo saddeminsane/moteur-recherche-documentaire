@@ -1,0 +1,3 @@
+L'apprentissage automatique
+
+L'apprentissage automatique, ou machine learning, permet à un ordinateur d'apprendre à partir de données sans être programmé explicitement pour chaque tâche. On distingue l'apprentissage supervisé, où les exemples sont étiquetés, l'apprentissage non supervisé, qui découvre des regroupements, et l'apprentissage par renforcement, fondé sur des récompenses. La régression, les arbres de décision et les k plus proches voisins sont des algorithmes classiques.

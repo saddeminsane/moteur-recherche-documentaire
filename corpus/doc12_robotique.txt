@@ -1,0 +1,3 @@
+Robotique intelligente
+
+La robotique intelligente associe des capteurs, des actionneurs et des algorithmes pour automatiser des tâches physiques. Les robots industriels assemblent des pièces, les robots de service assistent les personnes et les drones explorent des zones dangereuses. L'apprentissage par renforcement permet aux robots d'améliorer leurs gestes par essais successifs.

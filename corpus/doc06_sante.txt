@@ -1,0 +1,3 @@
+Intelligence artificielle et santé
+
+En médecine, l'intelligence artificielle aide à détecter des tumeurs sur des radiographies, à prédire des maladies et à découvrir de nouveaux médicaments. Les hôpitaux utilisent des modèles pour analyser les dossiers des patients et optimiser les rendez-vous. La protection des données de santé et la responsabilité du diagnostic restent des enjeux majeurs.

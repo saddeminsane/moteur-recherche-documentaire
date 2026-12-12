@@ -1,0 +1,3 @@
+Introduction à l'intelligence artificielle
+
+L'intelligence artificielle regroupe l'ensemble des techniques qui permettent à une machine d'imiter certaines capacités humaines comme le raisonnement, l'apprentissage et la perception. Le terme apparaît en 1956 lors de la conférence de Dartmouth. Aujourd'hui, l'intelligence artificielle est présente dans les téléphones, les moteurs de recherche et les services en ligne. Elle repose sur des données, des algorithmes et une grande puissance de calcul.

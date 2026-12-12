@@ -1,0 +1,3 @@
+Traitement automatique du langage naturel
+
+Le traitement automatique du langage naturel permet aux machines de comprendre et de produire du texte. Ses tâches principales sont la tokenisation, la traduction automatique, l'analyse des sentiments et les systèmes de questions-réponses. Les moteurs de recherche utilisent le traitement du langage pour interpréter les requêtes et indexer les documents.

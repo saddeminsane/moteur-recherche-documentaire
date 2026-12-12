@@ -1,0 +1,3 @@
+Réseaux de neurones et apprentissage profond
+
+Un réseau de neurones artificiel s'inspire du cerveau humain : il est composé de couches de neurones reliés par des poids ajustés pendant l'entraînement grâce à la rétropropagation du gradient. L'apprentissage profond utilise des réseaux comportant de nombreuses couches et obtient d'excellents résultats en reconnaissance d'images et de la parole. Il nécessite de grandes quantités de données et des cartes graphiques puissantes.

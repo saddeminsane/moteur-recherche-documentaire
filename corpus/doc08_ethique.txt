@@ -1,0 +1,3 @@
+Éthique de l'intelligence artificielle
+
+L'éthique de l'intelligence artificielle s'intéresse aux biais des algorithmes, à la transparence des décisions, au respect de la vie privée et à la responsabilité. Un modèle entraîné sur des données biaisées peut reproduire des discriminations. Des cadres réglementaires, comme le règlement européen sur l'IA, imposent des obligations selon le niveau de risque.

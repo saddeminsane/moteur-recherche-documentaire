@@ -1,0 +1,3 @@
+Systèmes de recommandation
+
+Les systèmes de recommandation suggèrent des films, des produits ou des articles adaptés à chaque utilisateur. Le filtrage collaboratif compare les comportements de plusieurs utilisateurs, tandis que le filtrage basé sur le contenu analyse les caractéristiques des éléments. Les plateformes de streaming et de commerce en ligne en dépendent pour fidéliser leurs clients.

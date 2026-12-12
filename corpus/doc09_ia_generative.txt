@@ -1,0 +1,3 @@
+L'intelligence artificielle générative
+
+L'intelligence artificielle générative produit du texte, des images, de la musique ou du code à partir d'une simple description. Les grands modèles de langage, entraînés sur d'immenses corpus, génèrent des réponses cohérentes. Ils soulèvent des questions sur les droits d'auteur, la désinformation et les hallucinations, c'est-à-dire des informations inventées.

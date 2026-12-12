@@ -1,0 +1,3 @@
+Vision par ordinateur
+
+La vision par ordinateur donne aux machines la capacité d'analyser des images et des vidéos. Les réseaux de neurones convolutifs détectent des objets, reconnaissent des visages et segmentent des scènes. Les applications vont de la surveillance à l'inspection industrielle, en passant par la conduite autonome et l'imagerie médicale.

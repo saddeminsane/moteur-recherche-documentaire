@@ -1,0 +1,3 @@
+Recherche d'information et moteurs de recherche
+
+La recherche d'information consiste à retrouver, dans une grande collection de documents, ceux qui répondent au besoin d'un utilisateur. Un moteur de recherche construit un index inversé associant chaque terme aux documents qui le contiennent. Le modèle vectoriel et la pondération TF-IDF permettent ensuite de classer les documents par pertinence.
